@@ -212,26 +212,19 @@ a safety-rated robot control system.
 
 ## Gallery
 
-### Dashboard
+TIV AMR Status Display - Hardware and interface testing.
 
-![Dashboard](images/dashboard.jpg)
-
-### AMR Running
-
-![Running](images/running.jpg)
-
-### Motor Monitoring
-
-![Motors](images/motors.jpg)
-
-### Display Settings
-
-![Settings](images/settings.jpg)
-
-### Ubuntu Simulator
-
-![Simulator](images/simulator.jpg)
-
-### Hardware
-
-![Hardware](images/hardware.jpg)
+<table>
+  <tr>
+    <td width="50%"><img src="images/1ba2f174-8a9a-46a2-a676-f1efb377f13d.jpeg" width="100%"></td>
+    <td width="50%"><img src="images/3bd17282-952e-4b56-b689-1dcdca661f30.jpeg" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/4bcab97c-d4fd-4ac9-86d0-0830660b22c6.jpeg" width="100%"></td>
+    <td width="50%"><img src="images/95fcd247-664b-4e21-9bd5-2090f83f2c77.jpeg" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/a005114b-78de-4585-b6c8-c7aaf42491f8.jpeg" width="100%"></td>
+    <td width="50%"><img src="images/af962c5f-276a-42eb-9126-fdc63a01165c.jpeg" width="100%"></td>
+  </tr>
+</table>
