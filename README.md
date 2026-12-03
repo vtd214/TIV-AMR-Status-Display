@@ -209,3 +209,29 @@ Current firmware: V3.0 STABLE
 
 This display is a monitoring interface, not
 a safety-rated robot control system.
+
+## Gallery
+
+### Dashboard
+
+![Dashboard](images/dashboard.jpg)
+
+### AMR Running
+
+![Running](images/running.jpg)
+
+### Motor Monitoring
+
+![Motors](images/motors.jpg)
+
+### Display Settings
+
+![Settings](images/settings.jpg)
+
+### Ubuntu Simulator
+
+![Simulator](images/simulator.jpg)
+
+### Hardware
+
+![Hardware](images/hardware.jpg)
