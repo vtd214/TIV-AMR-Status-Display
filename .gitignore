@@ -1,0 +1,39 @@
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Visual Studio Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Local backups
+backup/
+*.bak
+*.backup
+*.old
+
+# Build artifacts
+*.elf
+*.map
+*.bin
+
+# Logs
+*.log
+
+# Environment and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary files
+*.swp
+*.tmp
+.DS_Store
